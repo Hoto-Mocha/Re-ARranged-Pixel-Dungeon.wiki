@@ -1,0 +1,1 @@
+Welcome to the Re-ARranged-Pixel-Dungeon wiki!
