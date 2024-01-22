@@ -5,3 +5,4 @@ In here, you can find various useful tips or game mechanics of ReARranged Pixel 
 Let's explore other pages!
 
 - [Alchemy Recipe](https://github.com/Hoto-Mocha/Re-ARranged-Pixel-Dungeon/wiki/ReARPD-Recipe)
+- [ARPD Wiki](https://github.com/Hoto-Mocha/ARranged-Pixel-Dungeon/wiki)
