@@ -6,4 +6,3 @@ Let's explore other pages!
 
 - [Alchemy Recipe](https://github.com/Hoto-Mocha/Re-ARranged-Pixel-Dungeon/wiki/ReARPD-Recipe)
 - [ARPD Wiki](https://github.com/Hoto-Mocha/ARranged-Pixel-Dungeon/wiki)
--test
