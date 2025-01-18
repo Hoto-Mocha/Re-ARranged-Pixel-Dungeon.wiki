@@ -1,1 +1,1 @@
-![REARPD_recipe](https://github.com/Hoto-Mocha/Re-ARranged-Pixel-Dungeon/blob/master/mod-docs/REARPD_recipe.png?raw=true)
+![recipe](https://github.com/user-attachments/assets/5613c990-99a7-496f-9cc1-e4af62052cd3)
