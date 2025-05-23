@@ -2,7 +2,7 @@ Introduction
 ---
 In here, you can learn how to use seedfinder in REARPD.
 
-In-game seedfinder credit: [Llyias's shpd-seedfinder-kr](https://github.com/Llyias/shpd-seedFinder-kr)
+In-game seedfinder credit: [Llyias' shpd-seedfinder-kr](https://github.com/Llyias/shpd-seedFinder-kr)
 
 How to Access SeedFinder
 ---
