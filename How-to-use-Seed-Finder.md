@@ -36,7 +36,7 @@ Here are some examples:
 
 1. Ignoring spaces
 ```
-4     f   lo   or en    d
+4     f   lo   o  re n    d
 ```
 -> It will result a random seed's result that trimmed at 4 floor.
 
