@@ -4,7 +4,6 @@ Last Updated: July 20, 2025
 
 At Rearranged PD, I highly value your privacy. This Privacy Policy explains what information Rearranged PD collects and how it's used.
 
-
 ## 1. No Data Collection
 Rearranged PD does not directly collect any personal information from you. While playing the game, I do not collect, store, or transmit any personally identifiable information such as your name, email address, location data, or device identifiers. This game does not require user login or account creation.
 
@@ -25,3 +24,4 @@ If you have any questions about this Privacy Policy, please contact me at:
 ```
 3072615@gmail.com
 ```
+Developer: _모카 (Hoto-Mocha)
