@@ -23,5 +23,5 @@ I may update this Privacy Policy from time to time. If there are any changes, I 
 ## 6. Contact Us
 If you have any questions about this Privacy Policy, please contact me at:
 ```
-Developer Email: 3072615@gmail.com
+3072615@gmail.com
 ```
