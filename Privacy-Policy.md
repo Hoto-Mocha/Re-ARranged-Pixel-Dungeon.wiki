@@ -1,6 +1,7 @@
 Summary of Application
 ---
 Application Name: Rearranged PD (or Rearranged Pixel Dungeon)
+
 Developer and 'I' in this document: _모카 (or Hoto-Mocha)
 
 What data is being collected?
